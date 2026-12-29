@@ -4,7 +4,7 @@ from openai import OpenAI
 
 load_dotenv()
 
-MODEL = os.getenv("MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("MODEL_2", "gemini-3.8-flash")
 
 def create_client() -> OpenAI:
     return OpenAI(
